@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ivanmartinez.vercel.app"><img src="https://img.shields.io/badge/Portfolio_%2F_CV-ivanmartinez.vercel.app-005FCC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio y CV"></a>
   <a href="https://www.linkedin.com/in/ivanmartinez1/"><img src="https://img.shields.io/badge/LinkedIn-ivanmartinez1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:martinezivan075@gmail.com"><img src="https://img.shields.io/badge/Email-martinezivan075%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -30,7 +31,7 @@ Busco sumarme a un **equipo IT estable (Trainee / Junior / Semi Senior inicial)*
 - **[RM Servicio Técnico](https://servicio-tecnico-rm.vercel.app)** ([código](https://github.com/ilmmg/servicio-tecnico-rm)): implementación, validación funcional y puesta en marcha de la web y herramientas internas de una pyme de reparación de electrodomésticos, acortando tiempos de entrega con desarrollo asistido por IA.
 - **Pipeline de automatización con IA:** flujo por consola con agentes para extracción automatizada de datos web, filtrado con LLMs, generación de documentos PDF a medida y ejecución programada con `cron`.
 - **Servidor propio (Home lab):** administración remota por consola (`SSH`) de un servidor Linux headless para pruebas y despliegue de servicios internos.
-- **Sitio personal y utilidades web:** desarrollo asistido por IA con control de versiones en Git/GitHub y publicación online.
+- **[Sitio personal y CV](https://ivanmartinez.vercel.app):** sitio estático optimizado e imprimible en A4 (modo claro/oscuro, fuentes autoalojadas y CSP), publicado con desarrollo asistido por IA y control de versiones en Git/GitHub.
 
 ---
 
