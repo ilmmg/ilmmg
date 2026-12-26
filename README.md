@@ -1,9 +1,9 @@
-<h1 align="center">Hola, soy Iván Martínez 👋</h1>
+<h1 align="center">Hola, soy Iván Leonel Martínez</h1>
 
 <p align="center">
-  <b>Desarrollador Full Stack · Analista de Sistemas</b><br>
-  Node.js · TypeScript · Next.js · PostgreSQL · Automatización con IA<br>
-  📍 Buenos Aires, Argentina · 🌎 Disponible para trabajo 100% remoto
+  <b>Desarrollador de Soluciones IT · Analista de Sistemas</b><br>
+  Análisis funcional y datos (DER, SQL) · Automatización con IA · Soporte Técnico IT<br>
+  📍 Buenos Aires, Argentina · 🌎 Prioridad remoto · Abierto a híbrido en CABA y GBA
 </p>
 
 <p align="center">
@@ -15,64 +15,73 @@
 
 ### Sobre mí
 
-Desde 2023 desarrollo como freelance **sistemas que hoy están en producción**: plataformas SaaS de trazabilidad y aplicaciones web para comercios y pymes, con integraciones de APIs REST y WhatsApp.
+Soy Técnico Superior en Análisis de Sistemas (ISFDyT N.º 46) y estudiante de la Licenciatura en Gestión de Tecnología (UNLaM).
 
-Trabajo de punta a punta: **relevo requerimientos** con el cliente, **modelo los datos** (DER, normalización 1FN–3FN), desarrollo **backend y frontend** y **despliego** en la nube.
+Desde enero de 2023 trabajo de forma independiente en **soluciones IT y soporte técnico para comercios y pymes**: relevo procesos y requerimientos, los traduzco en modelos de datos (DER, normalización 1FN–3FN) y consultas SQL básicas, implemento herramientas prácticas mediante desarrollo asistido por IA y doy soporte técnico integral (Windows, hardware, redes e impresoras) con seguimiento en Trello y planillas.
 
-También soy **docente de Informática**: sé explicar tecnología a personas no técnicas, documentar y capacitar usuarios.
+Desde marzo de 2024 también soy **docente de Informática, NTICx y Tecnologías de la Información** en escuelas secundarias de CABA y Provincia de Buenos Aires. Explicar tecnología a públicos no técnicos, armar documentación y guías de capacitación y administrar Google Workspace forman parte de mi trabajo diario.
 
-Busco un rol **100% remoto** como Desarrollador Full Stack / Backend o en automatización con IA.
-
----
-
-### 🚀 Proyecto destacado
-
-**[RM Servicio Técnico](https://servicio-tecnico-rm.vercel.app)** · [código](https://github.com/ilmmg/servicio-tecnico-rm)<br>
-Aplicación web para una pyme de reparación de electrodomésticos, hecha con Next.js, TypeScript y Tailwind CSS y desplegada en Vercel.
+Busco sumarme a un **equipo IT estable (Trainee / Junior / Semi Senior inicial)** en roles de Soluciones IT, Automatización con IA, Análisis Funcional / de Sistemas, Soporte Técnico IT o Desarrollo Junior.
 
 ---
 
-### 🛠️ Stack
+### Proyectos y práctica actual
 
-**Desarrollo**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+- **[RM Servicio Técnico](https://servicio-tecnico-rm.vercel.app)** ([código](https://github.com/ilmmg/servicio-tecnico-rm)): implementación, validación funcional y puesta en marcha de la web y herramientas internas de una pyme de reparación de electrodomésticos, acortando tiempos de entrega con desarrollo asistido por IA.
+- **Pipeline de automatización con IA:** flujo por consola con agentes para extracción automatizada de datos web, filtrado con LLMs, generación de documentos PDF a medida y ejecución programada con `cron`.
+- **Servidor propio (Home lab):** administración remota por consola (`SSH`) de un servidor Linux headless para pruebas y despliegue de servicios internos.
+- **Sitio personal y utilidades web:** desarrollo asistido por IA con control de versiones en Git/GitHub y publicación online.
 
-**Datos**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-modelado_y_normalización-336791?style=flat-square)
+---
 
-**Infraestructura y herramientas**
+### Herramientas y conocimientos
+
+**Análisis y datos**  
+![SQL básico](https://img.shields.io/badge/SQL-b%C3%A1sico-336791?style=flat-square)
+![Modelado de datos](https://img.shields.io/badge/Modelado_de_datos-DER_%C2%B7_1FN--3FN-2B5B84?style=flat-square)
+![Análisis funcional](https://img.shields.io/badge/An%C3%A1lisis_funcional-relevamiento_y_documentaci%C3%B3n-4A5568?style=flat-square)
+
+**IA y automatización**  
+![Desarrollo asistido por IA](https://img.shields.io/badge/Desarrollo_asistido_por_IA-Cursor_%C2%B7_VS_Code_%C2%B7_Copilot-1F2937?style=flat-square)
+![Agentes y cron](https://img.shields.io/badge/Automatizaci%C3%B3n-agentes_por_consola_%C2%B7_cron-2D3748?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-nociones-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![APIs de LLMs](https://img.shields.io/badge/APIs_de_LLMs-Gemini_%C2%B7_OpenAI_%C2%B7_Anthropic_(nociones)-4B5563?style=flat-square)
+
+**Desarrollo y versionado**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_(Debian)-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![HTML básico](https://img.shields.io/badge/HTML-b%C3%A1sico-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS básico](https://img.shields.io/badge/CSS-b%C3%A1sico-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**IA y automatización**
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/Integración_WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+**Sistemas, soporte y gestión**  
+![Windows](https://img.shields.io/badge/Soporte_Windows-hardware_%C2%B7_SO_%C2%B7_redes_%C2%B7_impresoras-0078D6?style=flat-square)
+![Linux SSH](https://img.shields.io/badge/Linux-consola_%2F_SSH_(b%C3%A1sico)-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-nociones-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white)
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white)
 
 ---
 
-### 🤖 En qué estoy ahora
+### Idiomas
 
-- Pipeline de automatización con agentes de IA: scraping de portales de empleo, clasificación con LLMs y generación de PDF con Node.js y Playwright, programado con cron.
-- Home lab: servidor Debian headless administrado por SSH.
-- Licenciatura en Gestión de Tecnología (UNLaM).
+- **Español:** nativo
+- **Inglés:** lectura técnica; conversación en desarrollo
 
 ---
 
 <details>
-<summary><b>🇬🇧 In English</b></summary>
+<summary><b>English summary</b></summary>
 
-Full stack developer and Systems Analyst from Buenos Aires, Argentina. Since 2023 I build production systems (SaaS traceability platforms and web apps) with Node.js, TypeScript, Next.js and PostgreSQL, including REST API and WhatsApp integrations. Open to 100% remote roles.
+<br>
+
+Systems Analyst (Technical Degree, ISFDyT N.º 46) and Technology Management undergraduate (UNLaM), based in Buenos Aires, Argentina.
+
+Since January 2023, I have worked independently on IT solutions and technical support for small businesses: gathering requirements, building data models (ERD, 1NF–3NF) and basic SQL queries, implementing web and internal tools with AI-assisted development (such as RM Servicio Técnico), automating repetitive tasks, and providing Windows, hardware, network, and printer support tracked in Trello and spreadsheets.
+
+Since March 2024, I have also taught Computer Science and IT in high schools, translating technical topics into clear language and creating technical documentation and training guides.
+
+Looking for a Trainee / Junior / early Mid-level role (remote preferred, or hybrid in Buenos Aires) in IT Solutions, AI Automation, Functional / Systems Analysis, IT Support, or Junior Development.
+
+Languages: Spanish (native) · English (technical reading; conversational skills in progress).
 
 </details>
